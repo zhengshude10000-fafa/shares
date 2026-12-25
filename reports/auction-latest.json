@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "type": "auction",
-  "date": "2026-12-24",
-  "generated_at": "2026-12-24T15:31:27.058047+08:00",
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T15:45:45.180797+08:00",
   "is_trading_day": true,
   "data_quality": {
     "ok": 12,
@@ -12,88 +12,88 @@
   "indices": [
     {
       "name": "上证指数",
-      "change_pct": 0.14,
+      "change_pct": -0.72,
       "view": "震荡，等待方向选择"
     },
     {
       "name": "深证成指",
-      "change_pct": 0.39,
+      "change_pct": -1.6,
       "view": "震荡，等待方向选择"
     },
     {
       "name": "创业板指",
-      "change_pct": 0.48,
-      "view": "震荡，等待方向选择"
+      "change_pct": -2.18,
+      "view": "偏弱，等待止跌确认"
     },
     {
       "name": "科创50",
-      "change_pct": 1.35,
-      "view": "震荡，等待方向选择"
+      "change_pct": -2.25,
+      "view": "偏弱，等待止跌确认"
     }
   ],
   "watchlist": [
     {
-      "code": "159558",
-      "name": "半导体设备ETF易方达",
-      "industry": "半导体设备",
-      "price": 0.834,
-      "change_pct": 0.85,
-      "view": "震荡，等待方向选择"
-    },
-    {
-      "code": "002274",
-      "name": "华昌化工",
-      "industry": "化工",
-      "price": 4.28,
-      "change_pct": 0.71,
+      "code": "000065",
+      "name": "北方国际",
+      "industry": "建筑与国际工程",
+      "price": 8.9,
+      "change_pct": -0.56,
       "view": "震荡，等待方向选择"
     },
     {
       "code": "601702",
       "name": "华峰铝业",
       "industry": "工业金属",
-      "price": 11.01,
-      "change_pct": 0.64,
-      "view": "震荡，等待方向选择"
-    },
-    {
-      "code": "000636",
-      "name": "风华高科",
-      "industry": "电子元件",
-      "price": 27.17,
-      "change_pct": 0.59,
-      "view": "震荡，等待方向选择"
-    },
-    {
-      "code": "000725",
-      "name": "京东方Ａ",
-      "industry": "面板",
-      "price": 4.24,
-      "change_pct": 0.47,
-      "view": "震荡，等待方向选择"
-    },
-    {
-      "code": "000065",
-      "name": "北方国际",
-      "industry": "建筑与国际工程",
-      "price": 8.95,
-      "change_pct": 0.34,
-      "view": "震荡，等待方向选择"
-    },
-    {
-      "code": "601958",
-      "name": "金钼股份",
-      "industry": "小金属",
-      "price": 17.45,
-      "change_pct": 0.11,
+      "price": 10.9,
+      "change_pct": -1.0,
       "view": "震荡，等待方向选择"
     },
     {
       "code": "002378",
       "name": "章源钨业",
       "industry": "小金属",
-      "price": 15.3,
-      "change_pct": -7.61,
+      "price": 15.07,
+      "change_pct": -1.5,
+      "view": "震荡，等待方向选择"
+    },
+    {
+      "code": "601958",
+      "name": "金钼股份",
+      "industry": "小金属",
+      "price": 17.15,
+      "change_pct": -1.72,
+      "view": "震荡，等待方向选择"
+    },
+    {
+      "code": "002274",
+      "name": "华昌化工",
+      "industry": "化工",
+      "price": 4.18,
+      "change_pct": -2.34,
+      "view": "偏弱，等待止跌确认"
+    },
+    {
+      "code": "000725",
+      "name": "京东方Ａ",
+      "industry": "面板",
+      "price": 4.12,
+      "change_pct": -2.83,
+      "view": "偏弱，等待止跌确认"
+    },
+    {
+      "code": "159558",
+      "name": "半导体设备ETF易方达",
+      "industry": "半导体设备",
+      "price": 0.795,
+      "change_pct": -4.68,
+      "view": "偏弱，等待止跌确认"
+    },
+    {
+      "code": "000636",
+      "name": "风华高科",
+      "industry": "电子元件",
+      "price": 25.63,
+      "change_pct": -5.67,
       "view": "显著走弱，优先控制风险"
     }
   ],
@@ -102,16 +102,9 @@
   "market_summary": "基于09:25集合竞价结束后的最新公开行情生成；重点观察高低开幅度与板块同步性。",
   "sector_observation": [
     {
-      "sector": "半导体设备",
+      "sector": "建筑与国际工程",
       "symbols": [
-        "半导体设备ETF易方达"
-      ],
-      "note": "观察板块内个股是否形成同步强弱"
-    },
-    {
-      "sector": "化工",
-      "symbols": [
-        "华昌化工"
+        "北方国际"
       ],
       "note": "观察板块内个股是否形成同步强弱"
     },
@@ -123,9 +116,17 @@
       "note": "观察板块内个股是否形成同步强弱"
     },
     {
-      "sector": "电子元件",
+      "sector": "小金属",
       "symbols": [
-        "风华高科"
+        "章源钨业",
+        "金钼股份"
+      ],
+      "note": "观察板块内个股是否形成同步强弱"
+    },
+    {
+      "sector": "化工",
+      "symbols": [
+        "华昌化工"
       ],
       "note": "观察板块内个股是否形成同步强弱"
     },
@@ -137,37 +138,27 @@
       "note": "观察板块内个股是否形成同步强弱"
     },
     {
-      "sector": "建筑与国际工程",
+      "sector": "半导体设备",
       "symbols": [
-        "北方国际"
+        "半导体设备ETF易方达"
       ],
       "note": "观察板块内个股是否形成同步强弱"
     },
     {
-      "sector": "小金属",
+      "sector": "电子元件",
       "symbols": [
-        "金钼股份",
-        "章源钨业"
+        "风华高科"
       ],
       "note": "观察板块内个股是否形成同步强弱"
     }
   ],
   "focus": [
     {
-      "code": "159558",
-      "name": "半导体设备ETF易方达",
-      "industry": "半导体设备",
-      "price": 0.834,
-      "change_pct": 0.85,
-      "view": "震荡，等待方向选择",
-      "auction_signal": "平开附近，等待开盘后方向确认"
-    },
-    {
-      "code": "002274",
-      "name": "华昌化工",
-      "industry": "化工",
-      "price": 4.28,
-      "change_pct": 0.71,
+      "code": "000065",
+      "name": "北方国际",
+      "industry": "建筑与国际工程",
+      "price": 8.9,
+      "change_pct": -0.56,
       "view": "震荡，等待方向选择",
       "auction_signal": "平开附近，等待开盘后方向确认"
     },
@@ -175,28 +166,37 @@
       "code": "601702",
       "name": "华峰铝业",
       "industry": "工业金属",
-      "price": 11.01,
-      "change_pct": 0.64,
+      "price": 10.9,
+      "change_pct": -1.0,
       "view": "震荡，等待方向选择",
       "auction_signal": "平开附近，等待开盘后方向确认"
     },
     {
-      "code": "000636",
-      "name": "风华高科",
-      "industry": "电子元件",
-      "price": 27.17,
-      "change_pct": 0.59,
+      "code": "002378",
+      "name": "章源钨业",
+      "industry": "小金属",
+      "price": 15.07,
+      "change_pct": -1.5,
       "view": "震荡，等待方向选择",
-      "auction_signal": "平开附近，等待开盘后方向确认"
+      "auction_signal": "明显低开，观察是否快速收复竞价跌幅"
     },
     {
-      "code": "000725",
-      "name": "京东方Ａ",
-      "industry": "面板",
-      "price": 4.24,
-      "change_pct": 0.47,
+      "code": "601958",
+      "name": "金钼股份",
+      "industry": "小金属",
+      "price": 17.15,
+      "change_pct": -1.72,
       "view": "震荡，等待方向选择",
-      "auction_signal": "平开附近，等待开盘后方向确认"
+      "auction_signal": "明显低开，观察是否快速收复竞价跌幅"
+    },
+    {
+      "code": "002274",
+      "name": "华昌化工",
+      "industry": "化工",
+      "price": 4.18,
+      "change_pct": -2.34,
+      "view": "偏弱，等待止跌确认",
+      "auction_signal": "明显低开，观察是否快速收复竞价跌幅"
     }
   ],
   "risks": [
@@ -206,10 +206,10 @@
     "开盘后至少观察15分钟承接与量价确认"
   ],
   "next_actions": [
-    "半导体设备ETF易方达：平开附近，等待开盘后方向确认",
-    "华昌化工：平开附近，等待开盘后方向确认",
+    "北方国际：平开附近，等待开盘后方向确认",
     "华峰铝业：平开附近，等待开盘后方向确认",
-    "风华高科：平开附近，等待开盘后方向确认",
-    "京东方Ａ：平开附近，等待开盘后方向确认"
+    "章源钨业：明显低开，观察是否快速收复竞价跌幅",
+    "金钼股份：明显低开，观察是否快速收复竞价跌幅",
+    "华昌化工：明显低开，观察是否快速收复竞价跌幅"
   ]
 }
