@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "type": "pre-market",
-  "date": "2026-12-31",
-  "generated_at": "2026-12-31T15:23:16.588425+08:00",
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T15:39:22.345704+08:00",
   "is_trading_day": true,
   "data_quality": {
     "ok": 12,
