@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "type": "auction",
-  "date": "2026-12-31",
-  "generated_at": "2026-12-31T16:03:17.657950+08:00",
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T16:34:38.086898+08:00",
   "is_trading_day": true,
   "data_quality": {
     "ok": 12,
